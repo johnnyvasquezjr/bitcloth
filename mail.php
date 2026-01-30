@@ -4,7 +4,7 @@ $email = $_POST["email"];
 $message = $_POST["message"];
 
 
-$EmailTo = "lidiapushkar429@gmail.com";
+$EmailTo = "johnny@thedigitalarchitect.io";
 $Title = "New Message Received";
 
 // prepare email body text
